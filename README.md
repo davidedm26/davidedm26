@@ -26,8 +26,7 @@ I design, optimize, and deploy machine learning systems with a focus on **hardwa
 - **Data, Systems & Cloud:** Linux, Docker, Git, GitHub Actions, AWS (EC2, S3), FastAPI, MongoDB, Qdrant, ChromaDB, Apache Spark, Neo4j
 - **Languages:** Python, C/C++, SQL, TypeScript/JavaScript, Bash
 
-### Focus & Availability
+### Current Focus
 
-- Finishing my **M.Sc. in Computer Engineering** at University of Naples Federico II (expected Feb 2027, minimum expected grade 110/110).
-- Open to **Machine Learning Engineer**, **AI Engineer**, and **Inference / Edge AI** roles (full-time or thesis-to-hire).
-- Full project case studies, academic work, and CV available at **[davidedm26.github.io](https://davidedm26.github.io/)**.
+- Completing my **M.Sc. in Computer Engineering** at University of Naples Federico II (expected Feb 2027, minimum expected grade 110/110).
+- Full project case studies, academic work, and Resume available at **[davidedm26.github.io](https://davidedm26.github.io/)**.
